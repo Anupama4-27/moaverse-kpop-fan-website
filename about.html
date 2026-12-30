@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>About</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='style.css'>
+    <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<style>
+  body{
+    background:linear-gradient(rgb(123, 41, 182),rgb(36, 9, 55));
+    background-image: url("magnific_a-kpop-concert-person-hol_2995253096.png");
+    background-size: cover;
+   
+  }
+  nav{
+    top:0;
+    left:0;
+    width: 99%;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    backdrop-filter: blur(10px);
+    background: rgb(247, 246, 248);backdrop-filter: blur(10px);border-bottom:1px solid rgba(255,255,255,0.1);
+    border-radius: 40px; 
+    height:65px;
+    margin-top: 20px;
+    }
+    .navbar {
+      margin-bottom: 0 !important;
+      border: none;
+    }
+    nav a{
+         color: #337ab7;
+         text-decoration: none;
+         margin-left: 20px;
+
+    }
+    .logo{
+      color: aqua;
+      font-size: 20px;
+      font-weight: bold;
+      margin-left: 0;
+    }
+    .navbar-brand {
+      color: rgb(55, 36, 225);
+      text-decoration: none;
+      font-size: 25px;
+      font-style: oblique;
+    }
+    .nav-links {
+      display: flex;
+      list-style: none;
+     gap:25px;
+    }
+    .nav-links li a {
+      color: #9c52e5;
+      text-decoration: none;
+    }
+    .nav-links li a:hover, .active {
+      border-color: #a78bfa !;
+      font-weight: 600;
+      text-shadow: 0 0 8px rgba(196,181,253,0.5);
+    }
+
+/* DARK OVERLAY */
+.about-container{
+       margin: 60px auto; 
+       padding: 56px;
+       border-radius: 30px;
+       background:linear-gradient(rgba(144, 50, 167, 0.8),rgba(108, 75, 124, 0.252)); -webkit-backdrop-filter: blur(15px); border:1px solid rgba(255,255,255,0.4); border-radius: 15px; box-shadow:0 10px 30px rgba(0,0,0,0.5);
+       color:#ffffff;
+       width:110vh;
+       margin: auto; 
+       animation: fadeIn 0.8s ease-in-out;
+       margin-top: 90px;
+       margin-bottom: 70px;
+    }
+
+/* CONTENT */
+
+.about-content{
+    position:relative;
+    z-index:2;
+    color:white;
+
+    max-width:500px;
+}
+
+.small-title{
+    color:#d8b4fe;
+    letter-spacing:3px;
+    margin-bottom:20px;
+    font-size: 20px;
+}
+
+.about-content h2{
+    font-size:64px;
+    line-height:1.2;
+    margin-bottom:30px;
+}
+p{
+  font-size: 18px;
+}
+h5{
+  font-size: larger;
+}
+#loader{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #0a0a1a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+.spinner{
+  width: 60px;
+  height: 60px;
+  border: 5px solid rgba(255,255,255,0.2);
+border-top: 5px solid #c8a2ff;
+border-radius: 50%;
+animation: spin 1s linear infinite;
+}
+@keyframes spin{
+   100%{
+    transform: rotate(360deg);
+   }
+}
+  </style>
+</head>
+<div id="loader">
+  <div class="spinner"></div>
+</div>
+<body>
+    <nav>
+      <a class="navbar-brand" href="#"><img src="logo.png"alt="Moaverse logo" class="logo">Moaverse</a>
+       <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+    <li><a href="about.html"class="active">About</a></li>
+    <li><a href="songs.html">songs</a></li>
+    <li><a href="memb.html">members</a></li>
+    <li><a href="contact.html">contact</a></li>
+      </ul>
+ </nav>
+    <div class="about-container">
+
+   <!--<div class="about-image">
+      <img src="TXT-members-1-1.jpg" alt="txt">
+      </div>-->
+     
+       <p class="small-title">ABOUT THEM.</p>
+
+        <h5>
+            More Than Music.
+            A Universe Together🤍🤍..
+        </h5>
+
+        <p>
+            Tomorrow X Together, also known as TXT, is a South Korean K-pop boy group formed by HYBE Corporation and debuted in 2019. 
+            The group consists of five talented members — Soobin, Yeonjun, Beomgyu, Taehyun, and Huening Kai. 
+            Known for their unique concepts, emotional storytelling, powerful performances, and versatile music styles, TXT has captured the hearts of fans worldwide.
+        Their music blends genres like pop, rock, R&B, and synth-pop while exploring themes of youth, dreams, friendship, growth, and self-discovery. 
+        TXT is especially loved for creating a magical “youthful fantasy” atmosphere through their albums, music videos, and performances.
+         Their fandom is called MOA, which stands for “Moments of Alwaysness,” symbolizing the special bond between the group and their fans.
+<p>This page is dedicated to the talented members who bring life, energy, and emotion to the group. Each member has a unique personality,
+   charm, and talent that makes the team special in their own way. From powerful performances and beautiful vocals to fun moments and unforgettable visuals, 
+   this section lets fans explore the individuality, creativity, and bond shared within the group. Discover more about their roles, styles, talents, and the special connection they share with fans around the world.</p>
+    <p> Dive into a world of music filled with emotion, energy, and unforgettable melodies. This page showcases songs that capture different moods, stories, and feelings through powerful vocals, meaningful lyrics, and stunning production.
+    From emotional ballads and soft melodies to energetic anthems and iconic fan favorites, explore tracks that make every moment special. Whether you want comforting music, exciting beats, or songs to replay endlessly, 
+    this collection celebrates the sound and artistry that fans love the most. 🎶✨</p>
+    </p>
+    </div>
+    <script>
+  window.addEventListener("load",function(){
+    document.getElementById("loader").style.display="none";
+  });
+</script>
+</body>
+</html>
+
+    

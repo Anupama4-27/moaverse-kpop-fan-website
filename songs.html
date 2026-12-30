@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>songs</title>
+    <link rel='stylesheet' type='text/css' media='screen' href='style.css'>
+    <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background:radial-gradient(rgb(133, 27, 247),rgb(255, 255, 255),rgb(82, 2, 132)); color: white; font-family: Arial, sans-serif; padding: 20px; }
+            nav{
+    top:0;
+    left:0;
+    width: 99%;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    backdrop-filter: blur(10px);
+    background: rgb(255, 255, 255);backdrop-filter: blur(10px);border-bottom:1px solid rgba(255,255,255,0.1);
+    border-radius: 40px; 
+    height:68px;
+    margin-top: 20px;
+    }
+    .navbar {
+      margin-bottom: 0 !important;
+      border: none;
+    }
+    nav a{
+         color: #337ab7;
+         text-decoration: none;
+         margin-left: 20px;
+
+    }
+    .logo{
+      color: aqua;
+      font-size: 20px;
+      font-weight: bold;
+      margin-left: 0;
+    }
+    .navbar-brand {
+      color: rgb(55, 36, 225);
+      text-decoration: none;
+      font-size: 25px;
+      font-style: oblique;
+    }
+    .nav-links {
+      display: flex;
+      list-style: none;
+     gap:25px;
+    }
+    .nav-links li a {
+      color: #753ee5;
+      text-decoration: none;
+    }
+    .nav-links li a:hover, .active {
+      border-color: #a78bfa !;
+      font-weight: 600;
+      text-shadow: 0 0 8px rgba(196,181,253,0.5);
+    }
+        .album-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 15px;
+            padding: 20px;
+
+        }
+
+        .album-item {
+            background-color: #c765ff;
+            border-radius: 8px;
+            overflow: hidden;
+            border:2px solid purple;
+            transition:0.4s;
+        }
+
+        .album-cover {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            background-color: #333;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        .album-info {
+            padding: 10px;
+        }
+
+        .album-title {
+            font-size: 15px;
+            font-weight: bold;
+            margin-bottom: 5px;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .album-year {
+            font-size: 13px;
+            color: #aaa;
+        }
+        h1{
+            color: #6e4ce9;
+            text-align: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 35px;
+        }
+        h3{
+            color:#4118d6
+        }
+        .album-cover img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition:0.4s;
+        }
+        .album-item:hover{
+
+             box-shadow:0 0 25px purple;
+             transform:translateY(-10px);
+
+        }
+        /* IMAGE ZOOM */
+
+       .album-cover:hover img{
+              transform:scale(1.1);
+       }
+       p{
+        text-align: center;
+        color: #4118d6;
+       }
+    </style>
+</head>
+<body>
+    <nav>
+    <a class="navbar-brand" href="#"><img src="logo.png"alt="Moaverse logo" class="logo">Moaverse</a>
+  <ul class="nav-links">
+    <li><a href="index.html" >Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="songs.html"class="active">songs</a></li>
+    <li><a href="memb.html">members</a></li>
+    <li><a href="contact.html">contact</a></li>
+  </ul>
+</nav>
+    <h1>Albums & Songs</h1><br>
+    <p>Discover TXT's songs,albums,and musical journey through every era and chapter✨.</p>
+    <h3>Studio Albums (full length)</h3>
+    <div class="album-grid">
+        <div class="album-item">
+            <div class="album-cover">
+                <img src="magic.jpg">
+            </div>
+            <div class="album-info">
+                <div class="album-title">The Dream Chapter:MAGIC(korean)</div>
+                <div class="album-year">2019</div>
+                <a href="https://music.youtube.com/playlist?list=OLAK5uy_mloTfOjg616DSM5Crr61T-SsakED8m71I&si=rmngqtKAuEkawr-8">Click here-></a>
+            </div>
+        </div>
+
+        <div class="album-item">
+            <div class="album-cover">
+              <img src="00000003.1609756194.5649_320.jpg">  
+            </div>
+            <div class="album-info">
+                <div class="album-title">Still Dreaming(japanese)</div>
+                <div class="album-year">2021</div>
+                  <a href="https://music.youtube.com/playlist?list=OLAK5uy_mDh3m8zYIt5aTkAl9U9tq8vsMdxrgB7Ig&si=WSETWdhqRTHBOMrC">Click here-></a>
+            </div>
+        </div>
+        <div class="album-item">
+            <div class="album-cover">
+                <img src="txt-the-chaos-chapter-freeze-tracklist-album-cover-v0-crl8s87223171.jpg">
+            </div>
+            <div class="album-info">
+                <div class="album-title">The Chaos Chapter: FREEZE(korean)</div>
+                <div class="album-year">2021</div>
+                  <a href="https://music.youtube.com/playlist?list=OLAK5uy_nYiFCb1YkzwkoQYp5QVTYNJ-9fVjqlyc0&si=fY_ql61fPvcZuH_W">Click here-></a>
+            </div>
+        </div>
+        <div class="album-item">
+            <div class="album-cover">
+                <img src="Tomorrow_X_Together_-_Sweet.png">
+            </div>
+            <div class="album-info">
+                <div class="album-title">SWEET(japanese)</div>
+                <div class="album-year">2023</div>
+                  <a href="https://music.youtube.com/playlist?list=OLAK5uy_nQ7jPyyUxkkw80qibrdNxFMS1hbtmOrT4&si=oDTIny2PZb0MyNjc">Click here-></a>
+            </div>
+        </div>
+        <div class="album-item">
+            <div class="album-cover">
+                <img src="freefall.jpg">
+            </div>
+            <div class="album-info">
+                <div class="album-title">The Name Chapter: FREEFALL(korean)</div>
+                <div class="album-year">2023</div>
+                  <a href="https://music.youtube.com/playlist?list=OLAK5uy_lzCAsKDZXkmEQo_yWpPzRtMSx6vCaTzTg&si=gAP9NA8dFb2FU3KO">Click here-></a>
+            </div>
+        </div>
+        <div class="album-item">
+            <div class="album-cover">
+                <img src="Tomorrow_X_Together_-_The_Star_Chapter_Together.png">
+            </div>
+            <div class="album-info">
+                <div class="album-title">The Star Chapter: TOGETHER(korean)</div>
+                <div class="album-year">2025</div>
+                  <a href="https://music.youtube.com/playlist?list=OLAK5uy_lgMZ0HP3TT0_fej9D95cHFuYRUDx2h6zE&si=brPCw7aeYjfvGpmh">Click here-></a>
+            </div>
+        </div>
+        <div class="album-item">
+            <div class="album-cover">
+                <img src="tomorrow-starkissed-820x820.jpg">
+            </div>
+            <div class="album-info">
+                <div class="album-title">Starkissed(japanese)</div>
+                <div class="album-year">2025</div>
+                  <a href="https://music.youtube.com/playlist?list=OLAK5uy_l3UOq52gI30GZD8VmY_2IvLCWdOtltHuE&si=cq8lHyCSWtEYU8Mp">Click here-></a>
+            </div>
+        </div>
+        </div>
+         <h3>Extended Plays (Mini Albums)</h3>
+    <div class="album-grid">
+        <div class="album-item">
+            <div class="album-cover">
+                <img src="TXT_The_Dream_Chapter_Star_Album_cover-1.png">
+            </div>
+            <div class="album-info">
+                <div class="album-title">The Dream Chapter:STAR(korean)</div>
+                <div class="album-year">2019</div> 
+                 <a href="https://music.youtube.com/playlist?list=OLAK5uy_lPru6ImU8PFgygYHawM7UsbAEdff8cheY&si=utNO40vzgNYZYIVK">Click here-></a>
+            </div>
+        </div>
+        <div class="album-item">
+            <div class="album-cover">
+                <img src="Eternity.jpg">
+            </div>
+            <div class="album-info">
+                <div class="album-title">The Dream Chapter: ETERNITY(korean)</div>
+                <div class="album-year">2020</div>
+                  <a href="https://music.youtube.com/playlist?list=OLAK5uy_n3zc0-BeGR6C7JUj3sKsfy87-6WjBwcTU&si=TwfgGJ7x8-4QNwDA
+
+">Click here-></a>
+            </div>
+        </div>
+        <div class="album-item">
+            <div class="album-cover">
+                <img src="19P3lLPNtKeM6x9RGOwO1swi.jpg">
+            </div>
+            <div class="album-info">
+                <div class="album-title">minisode 1:Blue Hour(korean)</div>
+                <div class="album-year">2020</div>
+                  <a href="https://music.youtube.com/playlist?list=OLAK5uy_lH0N1zw3t7IIcdCjr4boUXrnWg8k0JKR8&si=fo2KDHvw3fHEdBN8
+
+">Click here-></a>
+            </div>
+        </div> 
+        <div class="album-item">
+            <div class="album-cover">
+                <img src="TXT-Chaotic_Wonderland.jpeg">
+            </div>
+            <div class="album-info">
+                <div class="album-title">Chaotic Wonderland(japanese)</div>
+                <div class="album-year">2021</div>
+                  <a href="https://music.youtube.com/playlist?list=OLAK5uy_mKkR8ktegAKxnOjvV60spUMNwQ3jTAx1Q&si=OKOOyMgtfK4qxJMF
+
+">Click here-></a>
+            </div>
+        </div>
+        <div class="album-item">
+            <div class="album-cover">
+                <img src="minisode2.png">
+            </div>
+            <div class="album-info">
+                <div class="album-title">minisode 2:Thursday's Child(korean)</div>
+                <div class="album-year">2022</div>
+                  <a href="https://music.youtube.com/playlist?list=OLAK5uy_k8ojJBpyYmk2rlyymn-8Vwn4zrGbIsHRg&si=gIgtfgjE_Tv2fyeG
+
+">Click here-></a>
+            </div>
+        </div>
+        <div class="album-item">
+            <div class="album-cover">
+                <img src="temptation.png">
+            </div>
+            <div class="album-info">
+                <div class="album-title">The Name Chapter: TEMPTATION(korean)</div>
+                <div class="album-year">2023</div>
+                  <a href="https://music.youtube.com/playlist?list=OLAK5uy_kIEg3azL8ZGqjx5gdLQlvobd5yE6HzwyQ&si=Ycd9VhQkAVTQQirG">Click here-></a>
+            </div>
+        </div>
+        <div class="album-item">
+            <div class="album-cover">
+                <img src="tomorrow.jpg">
+            </div>
+            <div class="album-info">
+                <div class="album-title">minisode 3:TOMORROW(korean)</div>
+                <div class="album-year">2024</div>
+                  <a href="https://music.youtube.com/playlist?list=OLAK5uy_lH1TXTO3uvv-4Ba6hZsHCBzR2oOPWitMI&si=dVwbAO22V_uSqcqY">Click here-></a>
+            </div>
+        </div>
+        <div class="album-item">
+            <div class="album-cover">
+                <img src="sanctuary.jpg">
+            </div>
+            <div class="album-info">
+                <div class="album-title">The Star Chapter: SANCTUARY(korean)</div>
+                <div class="album-year">2024</div>
+                  <a href="https://music.youtube.com/playlist?list=OLAK5uy_lu--rFFWX66aQkkeh71KWIBVMQR-nl1QI&si=rM_27ZwraOBbrFos">Click here-></a>
+            </div>
+        </div>
+        <div class="album-item">
+            <div class="album-cover">
+                <img src="seventh.png">
+            </div>
+            <div class="album-info">
+                <div class="album-title">7TH YEAR:A Moment Of Stillness in the Throns(korean)</div>
+                <div class="album-year">2026</div>
+                  <a href="https://music.youtube.com/playlist?list=OLAK5uy_k3n0PB10tAtzWIeXG53ltmnBsgJhLfYXk&si=yEmBDqGgb6AR9MoI">Click here-></a>
+            </div>
+        </div>
+        <div class="album-item">
+            <div class="album-cover">
+                <img src="fight or escape.jpg">
+            </div>
+            <div class="album-info">
+                <div class="album-title">The Chaos Chapter:FIGHT OR ESCAPE(korean)</div>
+                <div class="album-year">2026</div>
+                  <a href="https://music.youtube.com/playlist?list=OLAK5uy_mntu0JdG8yG_Sqzt706MPfresq6JyFEug&si=nsFcZIUFfTmXUZ7w">Click here-></a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
+
+
+
+

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>gallery</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel='stylesheet' type='text/css' media='screen' href='style.css'>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body{
+      background: linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.3)),url("magnific_a-kpop-concert-person-hol_2995253096.png");
+        background-size:cover;
+    }
+     nav{
+    top:0;
+    left:0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    backdrop-filter: blur(10px);
+    background: rgb(247, 246, 248);backdrop-filter: blur(10px);border-bottom:1px solid rgba(255,255,255,0.1);
+    border-radius: 40px; 
+    margin-top: 20px;
+    }
+    .navbar {
+      margin-bottom: 0 !important;
+      border: none;
+    }
+    nav a{
+         color: #337ab7;
+         text-decoration: none;
+         margin-left: 20px;
+
+    }
+    .logo{
+       width: 40px;
+       height: 40px;
+       border-radius: 50%;
+       margin-top: 1px;
+    }
+    .navbar-brand {
+      color:rgb(55, 36, 225);
+      text-decoration: none;
+      font-size: 25px;
+      font-style: oblique;
+    }
+    .nav-links {
+      display: flex;
+      list-style: none;
+     gap:25px;
+    }
+    .nav-links li a {
+      color: #9c52e5;
+      text-decoration: none;
+    }
+    .nav-links li a:hover, .active {
+      border-color: #a78bfa !;
+      font-weight: 600;
+      text-shadow: 0 0 8px rgba(196,181,253,0.5);
+    }
+
+/* GALLERY CARD */
+
+.gallery-card{
+
+ overflow:hidden;
+
+ border-radius:20px;
+
+ border:2px solid purple;
+ background: black;
+
+ transition:0.4s;
+
+}
+
+/* IMAGE */
+
+.gallery-card img{
+
+ width:100%;
+
+ height:300px;
+
+ object-fit:cover;
+ display: block;
+
+ transition:0.4s;
+
+}
+
+/* HOVER EFFECT */
+
+.gallery-card:hover{
+
+ box-shadow:0 0 25px purple;
+
+ transform:translateY(-10px);
+
+}
+
+/* IMAGE ZOOM */
+
+.gallery-card:hover img{
+
+ transform:scale(1.1);
+
+}
+.row{
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 50px;
+}
+.col-md-4{
+  width: 22.33%;
+  padding: 15px;
+  margin-left: 30px;
+}
+h1{
+  color: rgb(179, 151, 246);
+  text-align: center;
+}
+p{
+  text-align: center;
+}
+</style>
+</head>
+<body>
+  <nav>
+    <a class="navbar-brand" href="#"><img src="logo.png"alt="Moaverse logo" class="logo">Moaverse</a>
+        
+       <ul class="nav-links">
+     <li><a href="index.html">Home</a></li>
+      <li><a href="gallery.html"class="active">Gallery</a></li>
+    <li><a href="report.html">Report</a></li>
+    <li><a href="news.html">News</a></li>
+    <li><a href="feedback.html">Feedback</a></li>
+    <li><a href="more.html">More</a></li>
+      </ul>
+ </nav>
+ <br>
+ <h1>TXT Image-Gallery</h1><br>
+ <p> Explore a collection of TXT's memorable moments and iconic visuals.✨</p>
+   <div class="container mt-5">
+
+  <div class="row">
+
+    <!-- IMAGE 1 -->
+    <div class="col-md-4 mb-4">
+
+      <div class="gallery-card">
+
+        <img src="b14b3f108d5734ca92707b172bff6190.jpg">
+
+      </div>
+
+    </div>
+
+    <!-- IMAGE 2 -->
+    <div class="col-md-4 mb-4">
+
+      <div class="gallery-card">
+
+        <img src="txt.jpg">
+
+      </div>
+
+    </div>
+
+    <!-- IMAGE 3 -->
+    <div class="col-md-4 mb-4">
+
+      <div class="gallery-card">
+
+        <img src="moa.jpg">
+
+      </div>
+
+    </div>
+<div class="col-md-4 mb-4">
+
+      <div class="gallery-card">
+
+        <img src="unnamed (1).jpg">
+
+      </div>
+
+    </div>
+<div class="col-md-4 mb-4">
+
+      <div class="gallery-card">
+
+        <img src="sheets-txt-home_poster-645fbaa71b7f-C4Dc59Oe (1).webp">
+
+      </div>
+
+    </div>
+    <div class="col-md-4 mb-4">
+
+      <div class="gallery-card">
+
+        <img src="babac9fb0acb243a31b5ba7111e8f34e.jpg">
+
+      </div>
+
+    </div>
+<div class="col-md-4 mb-4">
+
+      <div class="gallery-card">
+
+        <img src="b3254c1f620bd292a5bfc5ae01f2a27a.jpg">
+
+      </div>
+
+    </div>
+    <div class="col-md-4 mb-4">
+
+      <div class="gallery-card">
+
+      <img src="b3254c1f620bd292a5bfc5ae01f2a27a.jpg">
+
+      </div>
+
+    </div>
+<div class="col-md-4 mb-4">
+
+      <div class="gallery-card">
+
+      <img src="txt-5.jpg">
+
+      </div>
+
+    </div>
+<div class="col-md-4 mb-4">
+
+      <div class="gallery-card">
+
+      <img src="0_bd1b74c3_404c_46c7_aad2_64455c33ce18_b9f2c668fd (1).jpg">
+
+      </div>
+
+    </div>
+
+    <div class="col-md-4 mb-4">
+
+      <div class="gallery-card">
+
+      <img src="024eb86996caf5b635cde2dd9eb7cbea.jpg">
+
+      </div>
+
+    </div>
+    <div class="col-md-4 mb-4">
+
+      <div class="gallery-card">
+
+      <img src="210516-the-chaos-chapter-freeze-concept-photo-world-ver-v0-qch2nd8mvaz61.jpg">
+
+      </div>
+
+    </div>
+    <div class="col-md-4 mb-4">
+
+      <div class="gallery-card">
+
+      <img src="t.png">
+
+      </div>
+
+    </div>
+    <div class="col-md-4 mb-4">
+
+      <div class="gallery-card">
+
+      <img src="Tomorrow_X_Together_at_a_Dior_event,_April_18,_2025.png">
+
+      </div>
+
+    </div>
+  </div>
+
+  </div>
+</body>
+</html>
+

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>report page</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='style.css'>
+    <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <style>
+  body {
+      font-family: 'Poppins', sans-serif;
+      background-image: url("laser-show-glowing-lines-neon-lights-with-black-background.jpg");
+      background-size:cover;
+    }
+      nav{
+    top:0;
+    left:0;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    backdrop-filter: blur(10px);
+    background: rgb(255, 255, 255);backdrop-filter: blur(10px);border-bottom:1px solid rgba(255,255,255,0.1);
+    border-radius: 40px; 
+    height:70px;
+    margin-top: 20px;
+    }
+    .navbar {
+      margin-bottom: 0 !important;
+      border: none;
+    }
+    nav a{
+         color: #337ab7;
+         text-decoration: none;
+         margin-left: 20px;
+
+    }
+    .logo{
+       width: 40px;
+       height: 40px;
+       border-radius: 50%;
+       margin-top: 1px;
+    }
+    .navbar-brand {
+      color:rgb(55, 36, 225);
+      text-decoration: none;
+      font-size: 25px;
+      font-style: oblique;
+    }
+    .nav-links {
+      display: flex;
+      list-style: none;
+     gap:25px;
+    }
+    .nav-links li a {
+      color: #a852cd;
+      text-decoration: none;
+    }
+    .nav-links li a:hover, .active {
+      border-color: #671da8 !;
+      font-weight: 900;
+      text-shadow: 0 0 8px rgba(253, 252, 255, 0.988);
+    }
+</style>
+  <nav>
+    <a class="navbar-brand" href="#"><img src="logo.png"alt="Moaverse logo" class="logo">Moaverse</a>>
+  <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="report.html" class="active">Report</a></li>
+    <li><a href="news.html">News</a></li>
+    <li><a href="feedback.html">Feedback</a></li>
+    <li><a href="more.html">More</a></li>
+  </ul>
+</nav>
+<div class="report-container">
+    <div class="card shadow p-4">
+      <h3>Report</h3>
+      <br>
+      <form>
+        <div class="mb-3">
+          <label for="email">Email ID:</label>
+          <input type="email" class="form-control" id="email" placeholder="Enter email" name="email" required>
+        </div><BR>
+        <div class="mb-3">
+          <label for="text">Description:</label>
+          <input type="text" class="form-control" id="description"  rows="6" column="3" placeholder="type here...." name="text" required>
+        </div><br>
+        <button type="submit" class="btn btn-primary">submit</button>
+      </form>
+    </div>
+  </div>
+<script src='main.js'></script>
+</body>
+</html>
